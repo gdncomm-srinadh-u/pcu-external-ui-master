@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="10" viewBox="0 0 7 10">
+    <g fill="none" fill-rule="evenodd">
+        <g fill="#BDBDBD">
+            <path d="M.476 6.02L6.706 3.598 6.706 2.422.476 0 .476 1.358 3.178 2.31 5.068 2.982 5.068 3.038 3.178 3.71.476 4.662zM0 7.658H7V8.858H0z" transform="translate(-1) translate(1 .342)"/>
+        </g>
+        <path d="M0 0H9V10H0z" transform="translate(-1)"/>
+    </g>
+</svg>

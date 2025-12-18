@@ -1,0 +1,39 @@
+.align-middle {
+  display: flex;
+  align-items: center;
+}
+
+.break-word {
+  word-break: break-word;
+}
+
+@mixin base-box{
+  background: $white;
+  border: 1px solid $pinkish-grey;
+  border-radius: 2px;
+}
+
+.flex-flow-auto{
+  flex: 1 1 auto;
+}
+
+.no-drop{
+  cursor: no-drop;
+}
+.dropdown__icon {
+  position: absolute;
+  right: 10px;
+  &_up {
+    transform: rotate(-180deg);
+    transition: transform .2s linear;
+  }
+  &_down {
+    transform: rotate(0deg);
+    transition: transform .2s linear;
+  }
+}
+
+.highlight {
+  @include font-semibold(-2, 100);
+  color: $cerulean;
+}

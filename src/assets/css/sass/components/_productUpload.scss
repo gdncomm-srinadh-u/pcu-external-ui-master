@@ -1,0 +1,43 @@
+.image__upload_box {
+  border: 1px dashed $silver-twelve;
+  border-radius: 4px;
+  position: relative;
+  cursor: pointer;
+  &_label {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 16px;
+    &_icon {
+      height: 18px;
+    }
+    &_text {
+      @include font-semibold(-4, 100);
+      margin-top: 8px;
+      color: $gray-1;
+    }
+  }
+}
+.image__overlay {
+  transition: .5s ease;
+  opacity: 0;
+  background: $thumbnail-background;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  span {
+    @include font-semibold(-2, 100);
+    color: $white;
+    max-width: 56px;
+    text-align: center;
+    line-height: 14px;
+  }
+}
+.align__center {
+  position: absolute;
+  top: 50%;
+  right: 50%;
+  transform: translate(50%, -50%);
+}

@@ -1,0 +1,32 @@
+.video__url {
+  display: flex;
+  max-width: 530px;
+  margin-bottom: 10px;
+  &_thumbnail {
+    height: 53px;
+    width: 53px;
+  }
+  &_description_section {
+    display: flex;
+    @include font-normal(-2, 100);
+    padding: 8px 12px;
+    border-radius: 8px;
+    background-color: $grey_241_6;
+    .trash__icon {
+      cursor: pointer;
+    }
+  }
+  &_metadata {
+    display: flex;
+    flex-direction: column;
+    &_description {
+      @include font-normal(-4, 100);
+      color: $black-11;
+      width: 433px;
+      margin-top: 4px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+  }
+}

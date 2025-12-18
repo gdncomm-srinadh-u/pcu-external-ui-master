@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="18px" viewBox="0 0 18 18" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: sketchtool 63.1 (101010) - https://sketch.com -->
+    <title>CA81F22F-C8D0-491A-AD72-4B178130772C</title>
+    <desc>Created with sketchtool.</desc>
+    <defs>
+        <path d="M0,1.15782917 C0,1.39547071 0.115668968,1.63311225 0.231337937,1.87075379 L5.08943461,8.52471692 C5.32077255,8.88117923 5.66777945,9 6.01478636,9 C6.36179327,9 6.70880017,8.88117923 6.94013811,8.52471692 L11.7982348,1.87075379 C12.1452417,1.39547071 12.0295727,0.56372532 11.5668968,0.20726301 C11.104221,-0.149199301 10.2945382,-0.0303785306 9.94753129,0.44490455 L6.01478636,5.79183921 L2.08204143,0.44490455 C1.73503453,-0.0303785306 0.925351748,-0.149199301 0.462675874,0.20726301 C0.115668968,0.44490455 0,0.80136686 0,1.15782917 Z" id="path-1"></path>
+    </defs>
+    <g id="UI" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Upload-product-using-flow-2" transform="translate(-4958.000000, -592.000000)">
+            <g id="Group-39" transform="translate(4651.000000, 71.000000)">
+                <g id="Dropdown-/-01-Desktop-/-03-With-Sub-List-/-Field-Text-Only" transform="translate(85.000000, 478.000000)">
+                    <g id="List-/-03-Individual-Component-/-No-Description-/-Left-Action" transform="translate(1.000000, 36.000000)">
+                        <g id="UI-Misc-/-List-/-Accessories-/-Icon" transform="translate(199.000000, 4.000000)">
+                            <g id="Iconography-/-System-Icon-/-18px-/-Chevron-/-Down" transform="translate(22.000000, 3.000000)">
+                                <g id="Arrow-down" transform="translate(9.000000, 9.500000) scale(-1, 1) translate(-9.000000, -9.500000) translate(3.000000, 5.000000)">
+                                    <g id="🔸-Icon-Color">
+                                        <mask id="mask-2" fill="white">
+                                            <use xlink:href="#path-1"></use>
+                                        </mask>
+                                        <g id="Mask"></g>
+                                        <rect fill="#fff" mask="url(#mask-2)" x="-3" y="-5" width="18" height="18"></rect>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

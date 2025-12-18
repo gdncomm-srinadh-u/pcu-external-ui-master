@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="18" viewBox="0 0 18 18">
+    <defs>
+        <path id="lc5jmtll8a" d="M7.706.173c.262.136.477.346.618.603l5.5 10.07c.39.714.113 1.601-.618 1.982-.217.113-.46.172-.706.172h-11C.672 13 0 12.344 0 11.535c0-.24.06-.477.177-.69l5.5-10.07c.39-.713 1.298-.983 2.029-.602zM7 10c-.553 0-1 .448-1 1s.447 1 1 1c.553 0 1-.448 1-1s-.447-1-1-1zm0-7c-.553 0-1 .504-1 1.125v3.75C6 8.496 6.447 9 7 9c.553 0 1-.504 1-1.125v-3.75C8 3.504 7.553 3 7 3z"/>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <g>
+            <g>
+                <path fill="#FFF" fill-opacity=".01" d="M0 0H18V18H0z" transform="translate(-388 -430) translate(388 430)"/>
+                <g transform="translate(-388 -430) translate(388 430) translate(2 2)">
+                    <mask id="uq43gqunwb" fill="#fff">
+                        <use xlink:href="#lc5jmtll8a"/>
+                    </mask>
+                    <path fill="#F7931E" d="M-2 -2H16V16H-2z" mask="url(#uq43gqunwb)"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

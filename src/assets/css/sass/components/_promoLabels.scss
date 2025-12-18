@@ -1,0 +1,68 @@
+.itempromo__labels {
+  @include font-semibold(-4, 100);
+  margin: 10px 0;
+  span {
+    padding: 2px 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-right: 3px;
+    display: inline-block;
+  }
+  &_ongoing {
+    background-color: $light-red;
+    color: $red;
+    border: 1px solid $red;
+  }
+  &_registered {
+    background-color: $warning-background;
+    color: $turmeric-yellow;
+    border: 1px solid $turmeric-yellow;
+  }
+  &_both {
+    background-color: $light-green-4;
+    color: $light-green-2;
+    border: 1px solid $light-green-2;
+  }
+  &_wholesale {
+    background-color: $endeavor;
+    color: $cerulean-two;
+    border: 1px solid $cerulean-two;
+    &_both {
+      display: inline-block;
+      margin-top: 4px;
+    }
+  }
+}
+
+.itempromo__banners {
+  @include font-normal(-2, 100);
+  color: $breadcrumb-color;
+  margin: 8px;
+  display: flex;
+  width: fit-content;
+  border-top-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  span {
+    padding: 6px;
+  }
+  .filled_color_design {
+    width: 10px;
+    border-top-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+  }
+  &.itempromo__labels_registered > .filled_color_design {
+    background-color: $turmeric-yellow;
+  }
+  &.itempromo__labels_ongoing > .filled_color_design {
+    background-color: $red;
+  }
+  &.itempromo__labels_both > .filled_color_design {
+    background-color: $light-green-2;
+  }
+  &_link {
+    @include font-semibold(-2, 100);
+    color: $cerulean-two;
+    cursor: pointer;
+  }
+}
+

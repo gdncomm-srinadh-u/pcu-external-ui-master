@@ -1,0 +1,34 @@
+$vertical-padding-1: 20px 0;
+$vertical-padding-2: 10px 0;
+
+$blu-font-family-body-text: "Blibli", -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+
+$horizontal-padding-1: 0 20px;
+
+%transition-slow{
+    transition: .37s ease-in-out;
+    moz-transition: .37s ease-in-out;
+    webkit-transition: .37s ease-in-out;
+}
+
+%transition-md{
+    transition: .6s ease-out;
+    moz-transition: .6s ease-out;
+    webkit-transition: .6s ease-out;
+}
+
+%transition-fast{
+    transition: .16s ease-in-out;
+    moz-transition: .16s ease-in-out;
+    webkit-transition: .16s ease-in-out;
+}
+
+%noselect {
+  -webkit-touch-callout: none; /* iOS Safari */
+    -webkit-user-select: none; /* Safari */
+     -khtml-user-select: none; /* Konqueror HTML */
+       -moz-user-select: none; /* Firefox */
+        -ms-user-select: none; /* Internet Explorer/Edge */
+            user-select: none; /* Non-prefixed version, currently
+                                  supported by Chrome and Opera */
+}

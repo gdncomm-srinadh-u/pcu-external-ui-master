@@ -1,0 +1,164 @@
+// @import "https://use.fontawesome.com/releases/v5.0.12/css/all.css";
+// @import "https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700,900&display=swap";
+
+@import "./base/_color";
+@import "./base/_reset";
+@import "./base/_typography";
+
+// @import "./components/_grid";
+// @import "./components/_loader";
+// @import "./components/_formComponent";
+// @import "./components/_modal";
+// @import "./components/_customSweetAlert";
+// @import "./components/_progressBar";
+// @import "./components/_videoPreview";
+// @import "./components/_wholesaleSection";
+// @import "./components/_promoLabels";
+// @import "./components/_productUpload";
+// @import "./helpers/_variables";
+// @import "./helpers/_common";
+
+$blu-font-family-body-text: "Blibli", -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+
+body {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: $body-background;
+  font-family: $blu-font-family-body-text;
+}
+#app {
+  @include font-normal(0,100);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+input[type="number"]::-webkit-inner-spin-button, input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  margin: 0;
+}
+
+.mce-notification.mce-in{
+  display: none;
+}
+
+.persona-wrap{
+  display: none;
+}
+
+.blu-datepicker .blu-datepicker-body__month button {
+  background: $cerulean-two;
+}
+
+// tinymce styling changes
+.product__detail .editor__container .desc__wpr {
+  .tox.tox-tinymce {
+    height: 254px !important;
+    .tox-editor-container {
+      .tox-editor-header {
+        z-index: 0;
+      }
+      .tox-toolbar__group {
+        border-top-left-radius: 4px;
+        border-top-right-radius: 4px;
+        button, .tox-split-button {
+          width: auto;
+          svg {
+            transform: scale(.7);
+            fill: $silver-01;
+          }
+        }
+      }
+      .mce-edit-area {
+        border-bottom-left-radius: 4px;
+        border-bottom-right-radius: 4px;
+        >iframe {
+          border-bottom-left-radius: 4px;
+          border-bottom-right-radius: 4px;
+        }
+      }
+    }
+  }
+}
+
+// creation page DLS calendar to open on top of the footer
+#preorderSection .option__days_weeks .blu-dropdown.b-active.b-btm .blu-dropdown-tray.b-overflow-y.b-shadowed {
+  z-index: 2;
+}
+
+.product__detail .product__detail_content .usp__field .textarea__container {
+  .keyword__highlights {
+    mark {
+      color: transparent;
+      background-color: $mark-color;
+    }
+  }
+  .blu-field__container {
+    background: transparent;
+  }
+}
+
+.blu-time-picker .blu-dropdown.blu-dropdown.schedule__time_picker {
+  min-width: 96px;
+  max-width: 96px;
+  background-color: unset;
+  .blu-dropdown {
+    width: 96px;
+  }
+}
+
+.blu-dropdown.schedule__date_picker {
+  min-width: 125px;
+  max-width: 125px;
+}
+
+.blibli__price {
+  width: 84px;
+  border-radius: 10px;
+  margin-top: 8px;
+  padding: 2px 8px;
+  background: $warning-background;
+  @include font-normal(-4, 100);
+  line-height: 1.33;
+  color:$turmeric-yellow
+}
+
+.pagination__position {
+  display: flex;
+  justify-content: flex-end;
+  max-width: 1200px;
+  margin: 24px auto;
+}
+.error {
+  border: 1px solid $cherry-red;
+  &__dashed{
+    border: 1px dashed $cherry-red;
+  }
+}
+.error__msg {
+  @include font-normal(-2, 100);
+  color: $cherry-red;
+}
+.brand__list {
+  .highlight {
+    @include font-semibold(-2, 100);
+    color: $cerulean;
+  }
+}
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+.dls__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.b-freeze {
+  pointer-events: none;
+}
+
+#variant-dialog-box-blu3 .attr__data_input .blu-dropdown.b-active>.blu-dropdown-tray {
+  width: 526px;
+}

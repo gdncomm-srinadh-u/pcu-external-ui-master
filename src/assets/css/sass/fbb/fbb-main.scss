@@ -1,0 +1,87 @@
+
+@import '@/assets/css/sass/base/_color.scss';
+.form-field {
+    box-sizing: border-box;
+    width: 200px; // remove later
+    font-size: 14px;
+    line-height: 16px;
+    padding: 8px 20px 8px 10px;
+    border: solid 1px $silver-ten;
+    border-radius: 4px;
+
+    &:focus {
+        border-color: $cerulean;
+    }
+
+    &:disabled {
+        background-color: $pale-grey;
+        cursor: not-allowed;
+    }
+}
+.text-uppercase {
+    text-transform: uppercase;
+}
+
+.text-truncate {
+    max-width: 90%;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.text-capitalize {
+    text-transform: capitalize;
+}
+
+.el-table {
+    border: solid 1px $silver-nine;
+    border-radius: 3px;
+    box-shadow: 0 2px 4px 0 $black-2;
+    th,td {
+        border-right: none !important;
+        border-bottom: 1px solid $light-border-grey !important;
+        .cell {
+            display: flex !important;
+            align-items: center !important;
+            font-size: 12px;
+        }
+    }
+    th .cell {
+        color: $black-11;
+        line-height: 1.29;
+        font-weight: normal;
+    }
+
+}
+
+tr.el-table__row.expanded td {
+    border-bottom: none !important;
+}
+
+.el-input__inner {
+    height: 34px !important
+}
+span.el-input__prefix {
+    left: 85% !important;
+}
+
+.el-table__expanded-cell[class*=cell] {
+    padding: 12px 38px;
+}
+
+.hide {
+    .cell {
+        visibility: hidden;
+    }
+}
+
+.el-table__expand-icon {
+    color: $cerulean-two !important;
+    & > .el-icon {
+        transform: rotate(90deg);
+        font-weight: 600 !important;
+    }
+    &--expanded {
+        -webkit-transform: rotate(180deg) !important;
+        transform: rotate(180deg) !important;
+    }
+}

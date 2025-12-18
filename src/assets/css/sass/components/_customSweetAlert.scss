@@ -1,0 +1,58 @@
+.sweetalert {
+  position: fixed;
+  z-index: 1000000;
+  width: 100vw;
+  height: 100vh;
+  left: 0;
+  top: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  &__content {
+    background-color: $white;
+    margin: auto;
+    padding: 10px;
+    border-radius: 4px;
+    width: 30%;
+    box-shadow: 0 26px 26px 0 $black-25;
+    word-break: break-all;
+    &_titletext {
+      @include font-semibold(6, 100);
+      padding: 18px 30px 24px 14px;
+    }
+    &_message {
+      @include font-normal(0, 100);
+      padding: 0px 14px 64px;
+    }
+    &_btncls {
+      text-align: right;
+      padding: 0 24px 16px 0;
+      &_okButton {
+        padding: 9px;
+        border-radius: 4px;
+        background-color: $cerulean;
+        border: 1px solid $cerulean;
+        cursor: pointer;
+        @include font-semibold(2, 100);
+        &_okbtntext {
+          text-align: center;
+          color: $white;
+        }
+      }
+      &_CancelButton {
+        border-radius: 4px;
+        border: solid 1px $cool-grey;
+        background-color: $white;
+        text-align: right;
+        cursor: pointer;
+        @include font-semibold(2, 100);
+        padding: 9px;
+        margin-right: 10px;
+        &_cancelbtntext {
+          text-align: center;
+        }
+      }
+    }
+  }
+}

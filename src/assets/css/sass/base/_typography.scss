@@ -1,0 +1,58 @@
+// Function for Font-Size
+@function fontSize($fontsize) {
+  @return 16px + $fontsize;
+}
+
+// Function for Font-Opacity
+@function fontOpacity($opacity) {
+  @return calc($opacity / 100);
+}
+
+// Font weight variables
+$light: 300;
+$normal: 400;
+$blue3-normal: 500;
+$semibold: 600;
+$bold: 700;
+$pdp-new-width: 996px;
+$product-info-element-width: 946px;
+
+@mixin base-font{
+	color: $black;
+}
+
+@mixin font-light($fontSize, $fontOpacity) {
+  @include base-font;
+	font-weight: $light;
+	font-size: fontSize($fontSize);
+	opacity: fontOpacity($fontOpacity);
+}
+
+@mixin font-normal($fontSize, $fontOpacity) {
+  @include base-font;
+	font-weight: $normal;
+	font-size: fontSize($fontSize);
+	opacity: fontOpacity($fontOpacity);
+}
+
+@mixin font-semibold($fontSize, $fontOpacity) {
+  @include base-font;
+	font-weight: $semibold;
+	font-size: fontSize($fontSize);
+	opacity: fontOpacity($fontOpacity);
+}
+
+@mixin font-blue3-normal($fontSize, $fontOpacity) {
+	@include base-font;
+	  font-weight: $blue3-normal;
+	  font-size: fontSize($fontSize);
+	  opacity: fontOpacity($fontOpacity);
+  }
+  
+
+@mixin font-bold($fontSize, $fontOpacity) {
+  @include base-font;
+	font-weight: $bold;
+	font-size: fontSize($fontSize);
+	opacity: fontOpacity($fontOpacity);
+}

@@ -1,0 +1,43 @@
+/*------------------please put container as root element of your component-----------------*/
+/*------------------for using grid as ROW or COLUMN please provide class grid-direction-row or grid-direction-column----------------*/
+
+.gridlist {
+  width: 100%;
+  display: flex;
+  &__col_md_1 {
+    width: 8.333%;
+  }
+  &__col_md_2 {
+    width: 16.666%;
+  }
+  &__col_md_3 {
+    width: 25%;
+  }
+  &__col_md_4 {
+    width: 33.333%;
+  }
+  &__col_md_5 {
+    width: 41.6666%;
+  }
+  &__col_md_6 {
+    width: 50%;
+  }
+  &__col_md_8 {
+    width: 66.666%;
+  }
+  &__col_md_9 {
+    width: 75%;
+  }
+  &__col_md_10 {
+    width: 83.333%;
+  }
+  &__col_md_12 {
+    width: 100%;
+  }
+}
+.grid-direction-row {
+  flex-flow: row wrap;
+}
+.grid-direction-column {
+  flex-flow: column wrap;
+}

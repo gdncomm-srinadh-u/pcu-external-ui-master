@@ -1,0 +1,43 @@
+<template>
+  <div id="rejected-products">
+    <filter-component
+      mainPageName="InActivePage"
+      :components="filters"
+      :searchData="searchData"
+      :totalItems="getActiveProductList.metadata.totalItems"
+      @updateElementsHeight="updateHeaderAndBoxShadowTop"
+      @filterActions="filterActions"
+    />
+    <table-component
+      mainPageName="InActivePage"
+      :boxShadowClassName="!getActiveProductList.content.length ? 'noresultinactive__box_shadow' : 'inactive__box_shadow'"
+      :key="getActiveProductList.requestId"
+      :requestId="getActiveProductList.requestId"
+      :columns="columns"
+      :actions="actions"
+      :options="options"
+      :tableItems="getActiveProductList.content"
+      :tableClass="'inactive-suspended-product'"
+      :sortingColumns="sortingColumns"
+      :isUpdateElementHeight="isUpdateElementsHeight"
+      :company="getBusinessPartner.company"
+      @callActions="tableActions"
+    />
+    <product-history v-if="openProductHistory"
+      :productData="productData"
+      :isLoadDLS="true"
+      @closeHistoryPopUp="closeHistoryPopUp"/>
+    <div v-if="numberOfPages > 1" class="pagination__position">
+      <BliPagination v-model:current="currentPage" size="small"
+        :total="Math.ceil(getActiveProductList.metadata.totalItems/getActiveProductList.metadata.size)"
+        @update:current="getPaginatedData">
+      </BliPagination>
+      <BliPaginationInput v-model:current="currentPage" size="small"
+        :total="Math.ceil(getActiveProductList.metadata.totalItems/getActiveProductList.metadata.size)"
+        @update:current="getPaginatedData">
+      </BliPaginationInput>
+    </div>
+   </div>
+</template>
+
+<script type="text/javascript" src="./js/suspended-products.js"></script>
